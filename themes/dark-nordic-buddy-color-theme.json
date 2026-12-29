@@ -464,6 +464,19 @@
       }
     },
     {
+      "name": "Booleans",
+      "scope": [
+        "constant.language.boolean",
+        "constant.language.php",
+        "constant.language.json",
+        "constant.language.python"
+      ],
+      "settings": {
+        "foreground": "#CC6666",
+        "fontStyle": ""
+      }
+    },
+    {
       "name": "Numbers",
       "scope": [
         "constant.numeric"
@@ -611,6 +624,7 @@
     "enumMember": "#DE935F",
     "keyword": "#B294BB",
     "number": "#CC6666",
+    "boolean": "#CC6666",
     "string": "#99CC99",
     "operator": "#E09A9A",
     "field:csharp": "#E0E0E0",
