@@ -2,7 +2,7 @@
   "name": "dark-nordic",
   "displayName": "Dark Nordic",
   "description": "A dark Nordic color theme for Visual Studio Code.",
-  "version": "1.4.6",
+  "version": "1.4.7",
   "publisher": "correiadark",
   "license": "MIT",
   "icon": "icon.png",
@@ -38,6 +38,11 @@
         "label": "Dark Mocha",
         "uiTheme": "vs-dark",
         "path": "./themes/Dark Mocha-color-theme.json"
+      },
+      {
+        "label": "Dark Nordic Buddy",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dark-nordic-buddy-color-theme.json"
       }
     ]
   }

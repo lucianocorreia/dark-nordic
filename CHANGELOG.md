@@ -6,6 +6,8 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
+- Add the Dark Nordic Buddy variant inspired by TJ DeVries’s Gruvbuddy theme.
+
 - Add the Dark Mocha variant with terracotta accents in place of pink.
 - Use the variable color consistently for C# fields and properties, including static members, in Dark Nordic and Dark Nordic Hard.
 
