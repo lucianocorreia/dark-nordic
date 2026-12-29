@@ -269,7 +269,7 @@
         "entity.name.function.macro.rust"
       ],
       "settings": {
-        "foreground": "#D8D98B",
+        "foreground": "#B9A789",
         "fontStyle": ""
       }
     },
@@ -424,6 +424,15 @@
       "settings": {
         "foreground": "#B294BB",
         "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "meta.attribute.rust"
+      ],
+      "settings": {
+        "foreground": "#B9A789",
+        "fontStyle": ""
       }
     },
     {
@@ -605,9 +614,12 @@
     },
     "component": "#D8D98B",
     "decorator": "#B294BB",
+    "decorator:rust": "#B9A789",
+    "attribute:rust": "#B9A789",
     "function": "#D8D98B",
     "method": "#D8D98B",
     "macro": "#D8D98B",
+    "macro:rust": "#B9A789",
     "function.defaultLibrary": "#B49BD9",
     "method.defaultLibrary": "#D8D98B",
     "function.defaultLibrary:go": "#B49BD9",
